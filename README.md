@@ -2,10 +2,10 @@
 ## 🌤 Weather Report for Hanoi
 
 - Temperature: 24°C
-- Feels like: 24.78°C
-- Conditions: few clouds
-- Humidity: 89%
-- Wind Speed: 5.52 m/s
+- Feels like: 24.65°C
+- Conditions: overcast clouds
+- Humidity: 84%
+- Wind Speed: 2.57 m/s
 
-Last updated: 2026-12-05 16:54:22 UTC
+Last updated: 2026-12-06 01:32:21 UTC
 <!-- WEATHER-END -->
